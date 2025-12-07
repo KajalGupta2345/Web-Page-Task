@@ -1,0 +1,142 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+.container {
+  background: #f7f7f7;
+  width: 100%;
+  display: flex;
+  justify-content: start;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+  padding: 1rem;
+}
+h1 {
+  font-size: 2.5rem;
+  background: #ba2c73;
+  color: white;
+  text-align: center;
+  margin-top: 1rem;
+  border-radius: 0.5rem;
+  padding: 0.7rem;
+  font-weight: bold;
+}
+.banner {
+  background: url("https://images.unsplash.com/photo-1598885159329-9377168ac375?q=80&w=1173&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+  background-size: cover;
+  background-position: center;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-shadow: 0px 0px 10px black;
+  padding: 1.5rem;
+  text-align: center;
+  border-radius: 0.5rem;
+}
+form {
+  width: 35%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem 1.5rem;
+  border-radius: 1rem;
+  border: 0.3rem solid #d675be;
+  transition: 0.3s ease-in-out;
+}
+form:hover {
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+form h2 {
+  font-size: 2rem;
+  text-align: center;
+}
+
+input,
+textarea {
+  border: none;
+  font-size: 1rem;
+  padding: 0.5rem 1rem;
+  border-radius: 0.3rem;
+  border: 0.1rem solid #ccc;
+}
+input:hover,
+textarea:hover {
+  border: 0.1rem solid #b49292;
+  transition: 0.3s;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  color: white;
+  font-size: 1rem;
+  background-color: #ba2c73;
+  border-radius: 0.3rem;
+  border-radius: 0.3rem;
+  border: none;
+  transition: ease-in all;
+  cursor: pointer;
+}
+button:hover {
+  opacity: 0.9;
+}
+
+.quote-box {
+  max-width: 600px;
+  margin: 3rem auto;
+  padding: 1.5rem;
+  background: #ffffff;
+  border-radius: 0.5rem;
+  box-shadow: 0px 5px 18px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: 0.3s ease-in-out;
+  border: 0.3rem solid #d675be;
+}
+
+.quote-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.quote-box h1 {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+  color: #c06363;
+  font-weight: 700;
+}
+
+.quote-box p {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #444;
+  font-style: italic;
+  margin-top: 0.5rem;
+}
+
+@media (max-width: 600px) {
+  .banner {
+    font-size: 1rem;
+  }
+  form{
+    width: 50%;
+  }
+  form h2 {
+    font-size: 1.5rem;
+  }
+  input,
+  textarea {
+    font-size: 0.8rem;
+  }
+}
